@@ -1,0 +1,8 @@
+torch>=2.0.0
+openai-whisper>=20231117
+llama-cpp-python>=0.2.0
+edge-tts>=6.1.0
+sounddevice>=0.4.6
+numpy>=1.24.0
+python-dotenv>=1.0.0
+scipy>=1.10.0
